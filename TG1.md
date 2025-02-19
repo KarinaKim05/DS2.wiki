@@ -2,14 +2,18 @@ Cenário de Negócio / Concepção:
 
 **Problema/Oportunidade:**
 > A crescente necessidade de gerenciar eficientemente as informações de uma biblioteca local, que atualmente utiliza métodos manuais, resultando em lentidão, erros e dificuldade de acesso aos dados.
+
 **Razão/Justificativa:**
 > A implementação de um sistema de software para a biblioteca otimizará o gerenciamento de livros, empréstimos, usuários e outras operações, melhorando a qualidade do serviço e a satisfação dos usuários.
+
 **Descrição Sucinta do Produto:**
 > Um sistema de gerenciamento de biblioteca que permitirá o cadastro de livros, usuários, empréstimos, devoluções, consultas e geração de relatórios, com uma interface intuitiva e fácil de usar.
+
 **Clientes, Usuários e Impactados:**
 > 1. Clientes: A direção da biblioteca.
 > 2. Usuários: Bibliotecários, funcionários e usuários da biblioteca.
 > 3. Impactados: A comunidade local que utiliza os serviços da biblioteca.
+
 **Critérios de Qualidade:**
 > 1. Usabilidade: Interface intuitiva e fácil de usar.
 > 2. Desempenho: Respostas rápidas e eficientes às solicitações.
